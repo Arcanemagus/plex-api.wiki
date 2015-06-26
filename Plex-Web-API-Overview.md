@@ -38,6 +38,7 @@ Base URL: http://IP:PORT/
 | X-Plex-Device | (Device name and model number, eg iPhone3,2, Motorola XOOM™, LG5200TV) |
 | X-Plex-Container-Size | (Paging Size, eg Plex-Container-Size=1) |
 | X-Plex-Container-Start | (Paging Start, eg X-Plex-Container-Start=0) |
+| X-Plex-Token | (Authentication token) |
 | Accept | (application/json - sometimes not valid JSON) |
 
 # Advanced Filtering

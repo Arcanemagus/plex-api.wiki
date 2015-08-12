@@ -17,6 +17,7 @@ Base URL: http://IP:PORT/
 |------|-----|-------------|
 | Get | / | Transcode bitrateinfo, myPlexauthentication info |
 | Get | /status/sessions | This will retrieve the "Now Playing" Information of the PMS. |
+| Get | /status/sessions/history/all | Retrieves a listing of all history views. |
 | Get | /search | ?query=string This will search the database for the string provided. |
 | Get | /library/sections | Contains all of the sections on the PMS. This acts as a directory and you are able to "walk" through it. |
 | Get | /:/prefs | Gets the server preferences |

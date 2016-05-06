@@ -2,6 +2,10 @@
 | Call | URL | Description |
 |------|-----|-------------|
 | POST | https://plex.tv/users/sign_in.xml | Use basic auth to Sign in to plex.tv for validating plex username/password and receive an auth token |
+| POST | https://plex.tv/users/sign_in.json | Same as above but return data as json |
+
+You must provide the following headers: X-Plex-Product X-Plex-Version X-Plex-Client-Identifier
+And the data: user[login]=login&user[password]=passwd
 
 # Request Headers
 | Header | Value |

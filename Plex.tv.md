@@ -34,6 +34,10 @@ And the data: user[login]=login&user[password]=passwd
 | Get | https://plex.tv/pms/playlists/queue/unwatched | Get Unwatched playlist queue (?) |
 | Get | https://plex.tv/pms/playlists/recommendations/unwatched | Get Unwatched playlist recommendations (?) |
 | Get | https://plex.tv/pms/:/ip | Get Current client remote IP |
+
+## No token required
+| Type | URL | Description |
+|------|-----|-------------|
 | Post | https://plex.tv/api/users/validate?invited_email=example_user | Validate username or email |
 
 ## Must provide server token from plex.tv/pms/servers.xml

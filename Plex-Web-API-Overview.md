@@ -26,6 +26,9 @@ Base URL: http://IP:PORT/
 | Get | /library/onDeck | Show ondeck list |
 | Get | photo/:/transcode?url=path-to-image&width=50&height=50 | Get Photo of specified Height and width |
 | GET | /myplex/account | Get Plex.TV account information |
+| Get | /system | General flex system information |
+| Get | /system/agents | Agents available (and some of their configuration) |
+
 
 # Request Headers
 | Header | Value |

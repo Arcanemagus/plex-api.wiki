@@ -34,7 +34,7 @@ And the data: user[login]=login&user[password]=passwd
 | Get | https://plex.tv/pms/playlists/queue/unwatched | Get Unwatched playlist queue (?) |
 | Get | https://plex.tv/pms/playlists/recommendations/unwatched | Get Unwatched playlist recommendations (?) |
 | Get | https://plex.tv/pms/:/ip | Get Current client remote IP |
-| Get | https://plex.tv/pins.xml | Request a temporary PIN to authenticate |
+| Post | https://plex.tv/pins.xml | Request a temporary PIN to authenticate |
 | Get | https://plex.tv/pins/pin_id.xml | Request the Authentication Status of a Pin |
 
 ## No token required

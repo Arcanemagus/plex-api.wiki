@@ -3,6 +3,8 @@
 |------|-----|-------------|
 | POST | https://plex.tv/users/sign_in.xml | Use basic auth to Sign in to plex.tv for validating plex username/password and receive an auth token |
 | POST | https://plex.tv/users/sign_in.json | Same as above but return data as json |
+| POST | https://plex.tv/pins.xml | Request a temporary PIN to authenticate |
+| GET | https://plex.tv/pins/pin_id.xml | Request the Authentication Status of a Pin (pin_id comes from the response of the above POST) |
 
 You must provide the following headers: X-Plex-Product X-Plex-Version X-Plex-Client-Identifier
 And the data: user[login]=login&user[password]=passwd
@@ -34,8 +36,6 @@ And the data: user[login]=login&user[password]=passwd
 | Get | https://plex.tv/pms/playlists/queue/unwatched | Get Unwatched playlist queue (?) |
 | Get | https://plex.tv/pms/playlists/recommendations/unwatched | Get Unwatched playlist recommendations (?) |
 | Get | https://plex.tv/pms/:/ip | Get Current client remote IP |
-| Post | https://plex.tv/pins.xml | Request a temporary PIN to authenticate |
-| Get | https://plex.tv/pins/pin_id.xml | Request the Authentication Status of a Pin |
 
 ## No token required
 | Type | URL | Description |

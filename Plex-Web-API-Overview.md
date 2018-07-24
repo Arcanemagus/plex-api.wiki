@@ -28,6 +28,7 @@ Base URL: http://IP:PORT/
 | GET | /myplex/account | Get Plex.TV account information |
 | Get | /system | General plex system information |
 | Get | /system/agents | Agents available (and some of their configuration) |
+| Get | /:/scrobble?key=rating_key_of_item&identifier=com.plexapp.plugins.library | Marks media item with the corresponding `ratingKey` tag as watched. Use `unscrobble` to mark unwatched.
 
 
 # Request Headers

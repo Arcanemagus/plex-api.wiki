@@ -29,6 +29,7 @@ Base URL: http://IP:PORT/
 | Get | /system | General plex system information |
 | Get | /system/agents | Agents available (and some of their configuration) |
 | Get | /:/scrobble?key=rating_key_of_item&identifier=com.plexapp.plugins.library | Marks media item with the corresponding `ratingKey` tag as watched. Use `unscrobble` to mark unwatched.
+| Get | /:/progress?key=rating_key_of_item&time=offset_in_ms&identifier=com.plexapp.plugins.library | Marks media item with the corresponding `ratingKey` as partially watched, populating its `viewOffset` field. Time is in milliseconds.
 
 
 # Request Headers

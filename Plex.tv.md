@@ -26,7 +26,8 @@ And the data: user[login]=login&user[password]=passwd
 | Type | URL | Description |
 |------|-----|-------------|
 | Get | https://plex.tv/devices.xml | Gets a list of available clients and servers |
-| Get | https://plex.tv/pms/servers.xml | Gets a list of servers and their sections |
+| Get | https://plex.tv/pms/servers.xml | Gets a list of servers and their sections. Limited to servers that have remote access enabled |
+| Get | https://plex.tv/api/resources | Gets a list of servers, devices and their sections |
 | Get | https://plex.tv/library/sections?redirect=0 | Get cloud Sync Sections |
 | Get | https://plex.tv/pms/servers.xml?includeLite=1 | Get simple list of servers |
 | Get | http://plex.tv/web/translations/en.json | Get Translations for example: en |

@@ -9,9 +9,9 @@ Known Request Params:
 * opacity - 0-100
 * background - hex color
 * format - png, jpg
-* blur - 0-100
-* minSize - unknown, always '1' in web interface requests
-* upscale - also always 1
+* blur - Zero to very large values, larger values take longer to render
+* minSize - 0,1 - images are always scaled proportionally. A value of '1' in minSize will make the smaller native dimension the dimension resized against.
+* upscale - 0,1 - allow images to be resized beyond native dimensions.
 * url - path to image within Plex
 * X-Plex-Token
 

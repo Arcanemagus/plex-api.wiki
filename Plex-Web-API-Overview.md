@@ -18,18 +18,18 @@ Base URL: http://IP:PORT/
 | Get | / | Transcode bitrateinfo, myPlexauthentication info |
 | Get | /status/sessions | This will retrieve the "Now Playing" Information of the PMS. |
 | Get | /status/sessions/history/all | Retrieves a listing of all history views. |
-| Get | /search | ?query=string This will search the database for the string provided. |
+| Get | /search?query=`string` | This will search the database for the `string` provided. |
 | Get | /library/sections | Contains all of the sections on the PMS. This acts as a directory and you are able to "walk" through it. |
 | Get | /:/prefs | Gets the server preferences |
 | Get | /servers | get the local List of servers |
-| Delete | /library/sections/section_id/ | Delete a section |
+| Delete | /library/sections/`section ID`/ | Delete a section |
 | Get | /library/onDeck | Show ondeck list |
-| Get | photo/:/transcode?url=path-to-image&width=50&height=50 | Get Photo of specified Height and width |
+| Get | photo/:/transcode?url=`path to image`&width=`width`&height=`height` | Get photo of specified **height** and **width** |
 | GET | /myplex/account | Get Plex.TV account information |
 | Get | /system | General plex system information |
 | Get | /system/agents | Agents available (and some of their configuration) |
-| Get | /:/scrobble?key=rating_key_of_item&identifier=com.plexapp.plugins.library | Marks media item with the corresponding `ratingKey` tag as watched. Use `unscrobble` to mark unwatched.
-| Get | /:/progress?key=rating_key_of_item&time=offset_in_ms&identifier=com.plexapp.plugins.library | Marks media item with the corresponding `ratingKey` as partially watched, populating its `viewOffset` field. Time is in milliseconds.
+| Get | /:/scrobble?key=`item rating key`&identifier=com.plexapp.plugins.library | Marks **item** with the corresponding `rating key` as watched. Use `/:/unscrobble...` to mark unwatched.
+| Get | /:/progress?key=`item rating key`&time=`offset`&identifier=com.plexapp.plugins.library | Marks media item with the corresponding `rating key` as partially watched, populating its `viewOffset` field. Time is in milliseconds.
 
 
 # Request Headers
@@ -52,24 +52,24 @@ You can get a filtered view of any section by using the following endpoint:
 ```
 GET /library/sections/X/all?<filters>
 ```
-The filters are expressed via querystring parameters. Each parameter contains a field, operator and value(s). Valid operators are =, >=, <=, and !=. For tag-based fields (e.g. genre), only = and != operators are allowed, and correspond to “are tagged with” and “are not tagged with”.
+The filters are expressed via querystring parameters. Each parameter contains a field, operator and value(s). Valid operators are `=`, `>=`, `<=`, and `!=`. For tag-based fields (e.g. genre), only `=` and `!=` operators are allowed, and correspond to “are tagged with” and “are not tagged with”.
 
-* year=2010 ⇢ returns all media from the year 2010
-* year>=1990 ⇢ returns all media from years 1990 and later.
-* year!=2012 ⇢ returns all media from years other than 2012.
-* year=2012,2013,2015 ⇢ returns all media from years 2012, 2013, and 2015.
+* `year=2010` ⇢ returns all media from the year 2010
+* `year>=1990` ⇢ returns all media from years 1990 and later.
+* `year!=2012` ⇢ returns all media from years other than 2012.
+* `year=2012,2013,2015` ⇢ returns all media from years 2012, 2013, and 2015.
 
 When multiple parameters are passed, they are logically ANDed together.
-* year=2010&rating>=5 ⇢ all media from the year 2012 with a 5 or greater.
+* `year=2010&rating>=5` ⇢ all media from the year 2012 with a 5 or greater.
 
 # Advanced Filtering
 You can get a list of alphanumeric characters to display by using the following endpoint:
 ```
-GET /library/sections/X/firstCharacter
+GET /library/sections/X/`first character`
 ```
 You can then use the provided keys to return media items for that character.
 ```
-GET /library/sections/X/firstCharacter/Y
+GET /library/sections/X/`first character`/Y
 ```
 
 # The Transcoders

@@ -138,7 +138,7 @@ The `/status/sessions` page displays all the "Now Playing" Information for the P
 | X Path | Type | Name | Description |
 |--------|------|------|-------------|
 | \\Video\ | Attribute | addedAt | The datetime stamp the video was added at in Epoch time. e.x. "1444694400" |
-| \\Video\ | Attribute | art | The URL for the art to the video relative to the base URL. This is the background image in Plex. |
+| \\Video\ | Attribute | art | The videos background image in Plex. e.x. "/library/metadata/75311/art/1589101175" |
 | \\Video\ | Attribute | audienceRating | Audience Rating for video. Based on RottenTomatoes, IMDb, or The Movie Database. e.x. "1.0"-"10.0" |
 | \\Video\ | Attribute | audienceRatingImage | Audience Rating Image for video. Based on RottenTomatoes, IMDb, or The Movie Database. e.x. "rottentomatoes://image.rating.spilled" |
 | \\Video\ | Attribute | chapterSource | Where the chapter source is generated. e.x. "agent", "file", "media", "mixed" |

@@ -5,7 +5,7 @@ The following pages document what has been unofficially discovered of the Plex A
 * [[Plex Web API Overview|Plex-Web-API-Overview]]
 * [[Plex.tv|Plex.tv]]
 * [[MediaContainer|MediaContainer]]
-* [[Current Sessions Status|Sessions-Status]]
+* [[Current Sessions Status|Current-Sessions-Status]]
 * [[MediaTypes|MediaTypes]]
 * [[Playback Control|Playback-Control]]
 

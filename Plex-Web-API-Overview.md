@@ -30,6 +30,7 @@ Base URL: http://IP:PORT/
 | Get | /system/agents | Agents available (and some of their configuration) |
 | Get | /:/scrobble?key=`item rating key`&identifier=com.plexapp.plugins.library | Marks **item** with the corresponding `rating key` as watched. Use `/:/unscrobble...` to mark unwatched.
 | Get | /:/progress?key=`item rating key`&time=`offset`&identifier=com.plexapp.plugins.library | Marks media item with the corresponding `rating key` as partially watched, populating its `viewOffset` field. Time is in milliseconds.
+| Get | /video/:/transcode/universal/decision?path=`path to video`&protocol=`eg http`&hasMDE=1 | Decision whether server can provide the video with/without transcoding (based on the client profile) |
 
 
 # Request Headers

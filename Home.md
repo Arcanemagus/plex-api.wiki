@@ -1,5 +1,7 @@
 Welcome to the plex-api wiki!
 
+See [this forum post](https://forums.plex.tv/t/authenticating-with-plex/609370) to learn how to make authenticated requests to Plex's API.
+
 The following pages document what has been unofficially discovered of the Plex API:
 
 * [[Plex Web API Overview|Plex-Web-API-Overview]]

@@ -45,12 +45,17 @@ Most of the playback commands take a mandatory mtype (music, photo, video) param
 |GET|/player/playback/setParameters|Set multiple playback parameters at once.<br>ex: /setParameters?volume=47?&shuffle=1&repeat=2|volume (0-100)<br>shuffle (0/1)<br>repeat (0/1/2)<br>mtype<br>commandID|
 |GET|/player/playback/setStreams|Select multiple playback streams at once.<br>ex: /player/playback/setStreams?audioStreamID=X&subtitleStreamID=Y&videoStreamID=Z|audioStreamID<br>subtitleStreamID<br>videoStreamID<br>mtype<br>commandID|
 
-### Example of request to playback specified media.
+Example of request to playback specified media.
 ```
 http://IP:PORT/player/playback/playMedia?key=%2Flibrary%2Fmetadata%2F<MEDIA ID>&offset=0&X-Plex-Client-Identifier=<CLIENT ID>&machineIdentifier=<SERVER ID>&address=<SERVER IP>&port=<SERVER PORT>&protocol=http&path=http%3A%2F%2F<SERVER IP>%3A<SERVER PORT>%2Flibrary%2Fmetadata%2F<MEDIA ID>
 ```
 
-### Example of request to start playback of current music item.  
+Example of request to start playback of current music item.  
 ```
 http://IP:PORT/player/playback/play?type=music&commandID=0&X-Plex-Target-Client-Identifier=<CLIENT ID>
 ```
+
+Example of request to adjust volume to 45%
+`
+http://IP:PORT/player/playback/setParameters?type=music&volume=45&commandID=0
+`

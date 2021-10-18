@@ -2,7 +2,7 @@
 [Descriptions from Python PlexAPI](https://python-plexapi.readthedocs.io/en/latest/modules/client.html)  
 
 
-Base URL: http://<MEDIA SERVER IP>:<MEDIA SERVER PORT>
+Base URL: `http://<MEDIA SERVER IP>:<MEDIA SERVER PORT>`  
 
 ## Navigation Commands
 **These commands navigate around the user-interface.**

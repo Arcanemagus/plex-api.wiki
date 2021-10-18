@@ -5,7 +5,7 @@
 Base URL: http://<MEDIA SERVER IP>:<MEDIA SERVER PORT>
 
 ## Navigation Commands
-### These commands navigate around the user-interface.
+** These commands navigate around the user-interface. **
 | Call | URL | Description |
 |------|-----|-------------|
 |GET|/player/navigation/back|Navigate back one position.|
@@ -25,7 +25,7 @@ Base URL: http://<MEDIA SERVER IP>:<MEDIA SERVER PORT>
 
 
 ## Playback Commands
-### These commands control the playback of media.
+** These commands control the playback of media. **
 Most of the playback commands take a mandatory commandID which is incremented for every command sent during a continuous browser session, but appears to accept '0' as a default value.
 Most of the playback commands take a mandatory mtype (music, photo, video) parameter to specify which media type to apply the command to, (except for playMedia). This is in case there are multiple things happening (e.g. music in the background, photo slideshow in the foreground).
 

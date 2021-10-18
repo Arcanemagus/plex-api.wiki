@@ -5,7 +5,7 @@
 Base URL: http://<MEDIA SERVER IP>:<MEDIA SERVER PORT>
 
 ## Navigation Commands
-** These commands navigate around the user-interface. **
+**These commands navigate around the user-interface.**
 | Call | URL | Description |
 |------|-----|-------------|
 |GET|/player/navigation/back|Navigate back one position.|
@@ -25,7 +25,7 @@ Base URL: http://<MEDIA SERVER IP>:<MEDIA SERVER PORT>
 
 
 ## Playback Commands
-** These commands control the playback of media. **
+**These commands control the playback of media.**  
 Most of the playback commands take a mandatory commandID which is incremented for every command sent during a continuous browser session, but appears to accept '0' as a default value.
 Most of the playback commands take a mandatory mtype (music, photo, video) parameter to specify which media type to apply the command to, (except for playMedia). This is in case there are multiple things happening (e.g. music in the background, photo slideshow in the foreground).
 
@@ -50,12 +50,12 @@ Example of request to playback specified media.
 http://IP:PORT/player/playback/playMedia?key=%2Flibrary%2Fmetadata%2F<MEDIA ID>&offset=0&X-Plex-Client-Identifier=<CLIENT ID>&machineIdentifier=<SERVER ID>&address=<SERVER IP>&port=<SERVER PORT>&protocol=http&path=http%3A%2F%2F<SERVER IP>%3A<SERVER PORT>%2Flibrary%2Fmetadata%2F<MEDIA ID>
 ```
 
-Example of request to start playback of current music item.  
+**Example of request to start playback of current music item. **  
 ```
 http://IP:PORT/player/playback/play?type=music&commandID=0&X-Plex-Target-Client-Identifier=<CLIENT ID>
 ```
 
-Example of request to adjust volume to 45%
+**Example of request to adjust volume to 45%**  
 `
 http://IP:PORT/player/playback/setParameters?type=music&volume=45&commandID=0
 `

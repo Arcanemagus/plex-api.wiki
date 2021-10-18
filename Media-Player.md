@@ -49,20 +49,22 @@ Most of the playback commands take a mandatory mtype (music, photo, video) param
 ```
 http://IP:PORT/player/playback/playMedia?key=%2Flibrary%2Fmetadata%2F<MEDIA ID>&offset=0&X-Plex-Client-Identifier=<CLIENT ID>&machineIdentifier=<SERVER ID>&address=<SERVER IP>&port=<SERVER PORT>&protocol=http&path=http%3A%2F%2F<SERVER IP>%3A<SERVER PORT>%2Flibrary%2Fmetadata%2F<MEDIA ID>
 ```
-`
-http://10.0.1.3:32400/player/playback/playMedia?type=music&containerKey=/playQueues/4460?own=1&machineIdentifier=<_server_ machineIdentifier>&commandID=0&X-Plex-Target-Client-Identifier=<_media player_ machineIdentifier>
-`
+```
+http://IP:PORT/player/playback/playMedia?type=music&containerKey=/playQueues/4460?own=1&machineIdentifier=<_server_ machineIdentifier>&commandID=0&X-Plex-Target-Client-Identifier=<_media player_ machineIdentifier>
+```
 **Example of request to start playback of current music item.**  
+
 ```
 http://IP:PORT/player/playback/play?type=music&commandID=0&X-Plex-Target-Client-Identifier=<_media player_ machineIdentifier>
-```
+```  
 
 **Example of request to adjust volume to 45%**  
-`
+```
 http://IP:PORT/player/playback/setParameters?type=music&volume=45&commandID=0&X-Plex-Target-Client-Identifier=<_media player_ machineIdentifier>  
-`
+```
 
 ## Request Headers
 | Header | Value | Description |
 |--------|-------|-------|
-| X-Plex-Target-Client-Identifier | (UUID, serial number, or other number unique per device) |This value can be found by sending a request to `http://IP:PORT/client` to see a list of media players connected to that particular server. Look for the media player wished to be controlled. The value of `machineIdentifier` is used here in the URL to specify which media player is to be controlled.|
+| X-Plex-Target-Client-Identifier | (UUID, serial number, or other number unique media player) | This value can be found by sending a request to `http://IP:PORT/client` to see a list of media players connected to that particular server. Look for the media player wished to be controlled. The value of `machineIdentifier` is used here in the URL to specify which media player is to be controlled.|
+| machineIdentifier | (UUID, serial number, or other number unique per server) | This value can be found by sending a request to `http://IP:PORT/` to see information about that particular server.  The value of `machineIdentifier` is used here in the URL to specify which server is being addressed.|

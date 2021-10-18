@@ -2,7 +2,7 @@
 [Descriptions from Python PlexAPI](https://python-plexapi.readthedocs.io/en/latest/modules/client.html)  
 
 
-Base URL: `http://<MEDIA SERVER IP>:<MEDIA SERVER PORT>`  
+Base URL: `http://<MEDIA SERVER IP>:<MEDIA SERVER PORT>(typically 32400)`  
 
 ## Navigation Commands
 **These commands navigate around the user-interface.**
@@ -45,17 +45,22 @@ Most of the playback commands take a mandatory mtype (music, photo, video) param
 |GET|/player/playback/setParameters|Set multiple playback parameters at once.<br>ex: /setParameters?volume=47?&shuffle=1&repeat=2|volume (0-100)<br>shuffle (0/1)<br>repeat (0/1/2)<br>mtype<br>commandID|
 |GET|/player/playback/setStreams|Select multiple playback streams at once.<br>ex: /player/playback/setStreams?audioStreamID=X&subtitleStreamID=Y&videoStreamID=Z|audioStreamID<br>subtitleStreamID<br>videoStreamID<br>mtype<br>commandID|
 
-Example of request to playback specified media.
+**Example of request to playback specified media.**  
 ```
 http://IP:PORT/player/playback/playMedia?key=%2Flibrary%2Fmetadata%2F<MEDIA ID>&offset=0&X-Plex-Client-Identifier=<CLIENT ID>&machineIdentifier=<SERVER ID>&address=<SERVER IP>&port=<SERVER PORT>&protocol=http&path=http%3A%2F%2F<SERVER IP>%3A<SERVER PORT>%2Flibrary%2Fmetadata%2F<MEDIA ID>
 ```
 
-**Example of request to start playback of current music item. **  
+**Example of request to start playback of current music item.**  
 ```
 http://IP:PORT/player/playback/play?type=music&commandID=0&X-Plex-Target-Client-Identifier=<CLIENT ID>
 ```
 
 **Example of request to adjust volume to 45%**  
 `
-http://IP:PORT/player/playback/setParameters?type=music&volume=45&commandID=0
+http://IP:PORT/player/playback/setParameters?type=music&volume=45&commandID=0&X-Plex-Target-Client-Identifier=<machineIdentifier>  
 `
+
+## Request Headers
+| Header | Value | Description |
+|--------|-------|-------|
+| X-Plex-Target-Client-Identifier | (UUID, serial number, or other number unique per device) |This value can be found by sending a request to `http://IP:PORT/client` to see a list of media players connected to that particular server. Look for the media player wished to be controlled. The value of `machineIdentifier` is used here in the URL to specify which media player is to be controlled.|

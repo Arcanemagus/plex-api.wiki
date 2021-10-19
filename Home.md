@@ -9,7 +9,7 @@ The following pages document what has been unofficially discovered of the Plex A
 * [[MediaContainer|MediaContainer]]
 * [[Current Sessions Status|Current-Sessions-Status]]
 * [[MediaTypes|MediaTypes]]
-* [[Playback Control|Playback-Control]]
+* [[Media Player|Media-Player]]
 
 Please feel free to contribute to further enhancing this documentation!
 

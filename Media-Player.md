@@ -66,5 +66,5 @@ http://IP:PORT/player/playback/setParameters?type=music&volume=45&commandID=0&X-
 ## Request Headers
 | Header | Value | Description |
 |--------|-------|-------|
-| X-Plex-Target-Client-Identifier | (UUID, serial number, or other number unique media player) | This value can be found by sending a request to `http://IP:PORT/client` to see a list of media players connected to that particular server. Look for the media player wished to be controlled. The value of `machineIdentifier` is used here in the URL to specify which media player is to be controlled.|
+| X-Plex-Target-Client-Identifier | (UUID, serial number, or other number unique media player) | This value can be found by sending a request to `http://IP:PORT/clients` to see a list of media players connected to that particular server. Look for the media player wished to be controlled. The value of `machineIdentifier` is used here in the URL to specify which media player is to be controlled.|
 | machineIdentifier | (UUID, serial number, or other number unique per server) | This value can be found by sending a request to `http://IP:PORT/` to see information about that particular server.  The value of `machineIdentifier` is used here in the URL to specify which server is being addressed.|

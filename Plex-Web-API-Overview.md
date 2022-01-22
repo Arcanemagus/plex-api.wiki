@@ -67,11 +67,11 @@ When multiple parameters are passed, they are logically ANDed together.
 # Advanced Filtering
 You can get a list of alphanumeric characters to display by using the following endpoint:
 ```
-GET /library/sections/X/`first character`
+GET /library/sections/X/firstCharacter
 ```
 You can then use the provided keys to return media items for that character.
 ```
-GET /library/sections/X/`first character`/Y
+GET /library/sections/X/firstCharacter/Y
 ```
 
 # The Transcoders

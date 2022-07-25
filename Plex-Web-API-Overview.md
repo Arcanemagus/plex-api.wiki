@@ -34,8 +34,8 @@ Base URL: http://IP:PORT/
 | Get | /video/:/transcode/universal/decision?path=`path to video`&protocol=`eg http`&hasMDE=1 | Ask the server whether it can provide the video with/without transcoding (based on the client profile) |
 
 
-# Request Headers
-| Header | Value |
+# Request Parameters
+| Parameter | Value |
 |--------|-------|
 | X-Plex-Platform | (Platform name, eg iOS, MacOSX, Android, LG, etc) |
 | X-Plex-Platform-Version | (Operating system version, eg 4.3.1, 10.6.7, 3.2) |
@@ -47,7 +47,11 @@ Base URL: http://IP:PORT/
 | X-Plex-Container-Size | (Paging Size, eg Plex-Container-Size=1) |
 | X-Plex-Container-Start | (Paging Start, eg X-Plex-Container-Start=0) |
 | X-Plex-Token | (Authentication token) |
-| Accept | (application/json - sometimes not valid JSON) |
+
+# Request Headers
+| Header | Value |
+|--------|-------|
+| Accept | (application/json - sometimes not valid JSON - or application/xml) |
 
 # Advanced Filtering
 You can get a filtered view of any section by using the following endpoint:

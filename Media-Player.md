@@ -45,9 +45,9 @@ Most of the playback commands take a mandatory mtype (music, photo, video) param
 |GET|/player/playback/setParameters|Set multiple playback parameters at once.<br>ex: /setParameters?volume=47?&shuffle=1&repeat=2|volume (0-100)<br>shuffle (0/1)<br>repeat (0/1/2)<br>mtype<br>commandID|
 |GET|/player/playback/setStreams|Select multiple playback streams at once.<br>ex: /player/playback/setStreams?audioStreamID=X&subtitleStreamID=Y&videoStreamID=Z|audioStreamID<br>subtitleStreamID<br>videoStreamID<br>mtype<br>commandID|
 
-**Example of request to playback specified media.**  
+**Example of request to playback specified media with minimal parameters**  
 ```
-http://IP:PORT/player/playback/playMedia?key=%2Flibrary%2Fmetadata%2F<MEDIA ID>&offset=0&X-Plex-Client-Identifier=<CLIENT ID>&machineIdentifier=<SERVER ID>&address=<SERVER IP>&port=<SERVER PORT>&protocol=http&path=http%3A%2F%2F<SERVER IP>%3A<SERVER PORT>%2Flibrary%2Fmetadata%2F<MEDIA ID>
+http://IP:PORT/player/playback/playMedia?key=/library/metadata/<MEDIA ID>&machineIdentifier=<SERVER ID>&address=<SERVER IP>&port=<SERVER PORT>
 ```
 ```
 http://IP:PORT/player/playback/playMedia?type=music&containerKey=/playQueues/4460?own=1&machineIdentifier=<_server_ machineIdentifier>&commandID=0&X-Plex-Target-Client-Identifier=<_media player_ machineIdentifier>

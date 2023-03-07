@@ -49,9 +49,6 @@ Most of the playback commands take a mandatory mtype (music, photo, video) param
 ```
 http://IP:PORT/player/playback/playMedia?key=/library/metadata/<MEDIA ID>&machineIdentifier=<SERVER ID>&address=<SERVER IP>&port=<SERVER PORT>
 ```
-```
-http://IP:PORT/player/playback/playMedia?type=music&containerKey=/playQueues/4460?own=1&machineIdentifier=<_server_ machineIdentifier>&commandID=0&X-Plex-Target-Client-Identifier=<_media player_ machineIdentifier>
-```
 **Example of request to start playback of current music item.**  
 
 ```

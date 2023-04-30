@@ -13,7 +13,6 @@ Known Request Params:
 * minSize - 0,1 - images are always scaled proportionally. A value of '1' in minSize will make the smaller native dimension the dimension resized against.
 * upscale - 0,1 - allow images to be resized beyond native dimensions.
 * url - path to image within Plex
-* X-Plex-Token
 
 Example Request from Plex Media Server.log:
 

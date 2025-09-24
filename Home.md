@@ -1,3 +1,9 @@
+# Official API
+
+Plex has released official API documentation here: https://developer.plex.tv/
+
+## Old information
+
 Welcome to the plex-api wiki!
 
 See [this forum post](https://forums.plex.tv/t/authenticating-with-plex/609370) to learn how to make authenticated requests to Plex's API.
